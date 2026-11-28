@@ -7,6 +7,9 @@ Sequoia Bridge is an advisory practice for AI-native companies. Engagements cove
 ## Pages
 
 - [Home](https://sequoiabridge.us/): Services, approach, selected engagements, team, partner network, and the primary booking call to action
+- [Services](https://sequoiabridge.us/services/)
+- [About](https://sequoiabridge.us/about/)
+- [Contact](https://sequoiabridge.us/contact/)
 - [Resume](https://sequoiabridge.us/resume.html): Product portfolio of Alisa Chen, Managing Partner
 
 ## Contact
