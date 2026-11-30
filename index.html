@@ -221,7 +221,7 @@ section{padding:40px 0}
 <a href="#join" onclick="closeMobileNav()">Join</a>
 <a href="#book" onclick="closeMobileNav()">Contact</a>
 </div>
-<a class="nav-cta js-book" href="#book">预约 30 分钟 /<br class="cta-break"> Book a 30-min call</a>
+<a class="nav-cta js-book" href="/book/">预约 30 分钟 /<br class="cta-break"> Book a 30-min call</a>
 <button class="nav-toggle" type="button" aria-label="Menu" onclick="toggleMobileNav()">&#9776;</button>
 </div>
 </nav>
@@ -230,7 +230,7 @@ section{padding:40px 0}
 <div class="hero-tag">Cross-Border Advisory for AI-Native Companies</div>
 <h1 class="hero-title">From <em>Shanghai</em> to <em>Silicon Valley</em> &mdash; Your Bridge to the US Market</h1>
 <p class="hero-desc">We help AI-native companies navigate the full journey from Pre-IPO preparation to US market entry &mdash; finding partners, customers, offices, factories, and the right ecosystem. Hardware and software, each on their own terms.</p>
-<div class="hero-cta-group"><a class="btn btn-primary js-book" href="#book">预约 30 分钟 / Book a 30-min call</a><a href="#services" class="btn btn-outline">How we work</a></div>
+<div class="hero-cta-group"><a class="btn btn-primary js-book" href="/book/">预约 30 分钟 / Book a 30-min call</a><a href="#services" class="btn btn-outline">How we work</a></div>
 <div style="margin-top:24px"><div class="badge-row"><span class="badge">Pre-IPO Strategy</span><span class="badge">Cross-Border GTM</span><span class="badge">Ecosystem Building</span><span class="badge">Regulatory</span><span class="badge">Supply Chain</span><span class="badge">Go-to-Market</span></div></div>
 </div><div>
 <div class="hero-card"><h3>Why AI-native companies choose us</h3>
@@ -328,7 +328,7 @@ section{padding:40px 0}
 <div class="section-label">30 minutes</div>
 <h2>预约 30 分钟 / Book a 30-min call</h2>
 <p class="subtitle">Tell us where you are between Pre-IPO preparation and a US market presence. We will use the half hour to map the gaps, the timeline, and whether we are the right fit.</p>
-<a class="btn btn-primary js-book" href="#book">预约 30 分钟 / Book a 30-min call</a>
+<a class="btn btn-primary js-book" href="/book/">预约 30 分钟 / Book a 30-min call</a>
 </div>
 </section>
 <footer>
@@ -367,7 +367,7 @@ section{padding:40px 0}
 function bookingHref() {
   var cfg = window.SEQUOIA_SITE || {};
   var url = String(cfg.bookingUrl || "").replace(/^\s+|\s+$/g, "");
-  if (url) return url;
+  if (url) return "/book/";
   var email = String(cfg.bookingEmail || "").replace(/^\s+|\s+$/g, "");
   if (!email) return "";
   var subject = cfg.bookingSubject || "Book a 30-min call";

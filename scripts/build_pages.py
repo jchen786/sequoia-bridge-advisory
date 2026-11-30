@@ -27,7 +27,7 @@ PAGE_SCRIPT = """<script src="/site.config.js"></script>
 function bookingHref() {
   var cfg = window.SEQUOIA_SITE || {};
   var url = String(cfg.bookingUrl || "").replace(/^\\s+|\\s+$/g, "");
-  if (url) return url;
+  if (url) return "/book/";
   var email = String(cfg.bookingEmail || "").replace(/^\\s+|\\s+$/g, "");
   if (!email) return "";
   var subject = cfg.bookingSubject || "Book a 30-min call";
@@ -173,7 +173,7 @@ def header():
 <a href="/#join">Join</a>
 <a href="/contact/">Contact</a>
 </div>
-<a class="nav-cta js-book" href="/#book">预约 30 分钟 /<br class="cta-break"> Book a 30-min call</a>
+<a class="nav-cta js-book" href="/book/">预约 30 分钟 /<br class="cta-break"> Book a 30-min call</a>
 <button class="nav-toggle" type="button" aria-label="Menu" onclick="toggleMobileNav()">&#9776;</button>
 </div>
 </nav>"""
@@ -301,10 +301,26 @@ def main():
 <div class="form-group"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" required autocomplete="email"></div>
 <div class="form-group"><label for="contact-message">Message</label><textarea id="contact-message" name="message" required></textarea></div>
 <button class="btn btn-primary" type="submit">Send</button>
+<p>Please do not include sensitive personal or financial information. If online submission is unavailable, send your message from your email application.</p>
+<p><a href="mailto:jchen822@hotmail.com">Email us directly / 直接发送邮件</a></p>
 <p id="contact-status" class="form-status" role="status"></p>
 </form>
-<p style="margin-top:24px"><a class="js-book" href="/#book">预约 30 分钟 / Book a 30-min call</a></p>
+<p style="margin-top:24px"><a class="js-book" href="/book/">预约 30 分钟 / Book a 30-min call</a></p>
 </div></section>""",
+        style=style,
+    )
+    book_page = page(
+        "Book a 30-minute consultation — Sequoia Bridge",
+        "Schedule an initial consultation about US market entry and cross-border advisory.",
+        "/book/",
+        """<section class="page-title"><div class="container"><h1>Book a 30-minute consultation / 预约咨询</h1></div></section>
+<section><div class="container">
+<p>Choose a time below, or use the direct booking link if the calendar does not load.</p>
+<p><a id="booking-fallback" href="https://calendly.com/jobchen786/30min?utm_source=sequoiabridge.us&amp;utm_medium=website" target="_blank" rel="noopener noreferrer">Open Calendly directly</a> · <a href="/contact/">Contact us</a></p>
+<p id="booking-status" role="status"></p>
+<div id="calendly-embed" style="min-width:0;height:760px;overflow:auto"></div>
+</div></section>""",
+        robots="noindex, follow",
         style=style,
     )
     not_found = page(
@@ -322,6 +338,7 @@ def main():
         ROOT / "services" / "index.html": services_page,
         ROOT / "about" / "index.html": about_page,
         ROOT / "contact" / "index.html": contact_page,
+        ROOT / "book" / "index.html": book_page,
         ROOT / "404.html": not_found,
     }
     for path, html in outputs.items():

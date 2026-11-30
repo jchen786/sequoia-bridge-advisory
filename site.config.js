@@ -5,6 +5,6 @@ window.SEQUOIA_SITE = {
   bookingUrl: "https://calendly.com/jobchen786/30min",
   bookingEmail: "jchen822@hotmail.com",
   bookingSubject: "Book a 30-min call / 预约 30 分钟",
-  // Optional contact-form POST URL. Empty uses mailto. No third-party signup.
+  // Set a verified https://formspree.io/f/FORM_ID after provider acceptance tests. Empty = email draft only.
   formEndpoint: ""
 };

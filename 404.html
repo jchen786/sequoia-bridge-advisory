@@ -201,7 +201,7 @@ section{padding:40px 0}
 <a href="/#join">Join</a>
 <a href="/contact/">Contact</a>
 </div>
-<a class="nav-cta js-book" href="/#book">预约 30 分钟 /<br class="cta-break"> Book a 30-min call</a>
+<a class="nav-cta js-book" href="/book/">预约 30 分钟 /<br class="cta-break"> Book a 30-min call</a>
 <button class="nav-toggle" type="button" aria-label="Menu" onclick="toggleMobileNav()">&#9776;</button>
 </div>
 </nav>
@@ -243,7 +243,7 @@ section{padding:40px 0}
 function bookingHref() {
   var cfg = window.SEQUOIA_SITE || {};
   var url = String(cfg.bookingUrl || "").replace(/^\s+|\s+$/g, "");
-  if (url) return url;
+  if (url) return "/book/";
   var email = String(cfg.bookingEmail || "").replace(/^\s+|\s+$/g, "");
   if (!email) return "";
   var subject = cfg.bookingSubject || "Book a 30-min call";
