@@ -38,7 +38,7 @@
     const status = $('contact-status');
     const button = form.querySelector('[type="submit"]');
     const endpoint = String(cfg.formEndpoint || '').trim();
-    const email = String(cfg.bookingEmail || 'jchen822@hotmail.com');
+    const email = String(cfg.bookingEmail || 'hello@sequoiabridge.us');
     let sending = false, started = false, completed = false;
     const say = (message) => { if (status) status.textContent = message; };
     const lock = (locked) => { sending = locked; if (button) button.disabled = locked; };

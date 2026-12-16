@@ -296,13 +296,13 @@ def main():
         "/contact/",
         """<section class="page-title"><div class="container"><h1>Contact</h1></div></section>
 <section><div class="container">
-<form id="contact-form" class="contact-form" action="mailto:jchen822@hotmail.com" method="post" enctype="text/plain">
+<form id="contact-form" class="contact-form" action="mailto:hello@sequoiabridge.us" method="post" enctype="text/plain">
 <div class="form-group"><label for="contact-name">Name</label><input id="contact-name" name="name" type="text" required autocomplete="name"></div>
 <div class="form-group"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" required autocomplete="email"></div>
 <div class="form-group"><label for="contact-message">Message</label><textarea id="contact-message" name="message" required></textarea></div>
 <button class="btn btn-primary" type="submit">Send</button>
 <p>Please do not include sensitive personal or financial information. If online submission is unavailable, send your message from your email application.</p>
-<p><a href="mailto:jchen822@hotmail.com">Email us directly / 直接发送邮件</a></p>
+<p><a href="mailto:hello@sequoiabridge.us">Email us directly / 直接发送邮件</a></p>
 <p id="contact-status" class="form-status" role="status"></p>
 </form>
 <p style="margin-top:24px"><a class="js-book" href="/book/">预约 30 分钟 / Book a 30-min call</a></p>
